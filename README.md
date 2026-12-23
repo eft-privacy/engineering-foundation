@@ -1,4 +1,5 @@
 # Engineering Foundation Toolkit
+<!-- Temporary fork check -->
 
 Engineering Foundation Toolkit (EFT) helps developers, tech leads and platform teams inspect an existing JavaScript, TypeScript or Angular workspace. Find out which engineering controls have evidence behind them, where that evidence runs out, and what to investigate next.
 
